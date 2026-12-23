@@ -5,6 +5,8 @@
   function fit() {
     var w = document.documentElement.clientWidth;
     page.style.zoom = w < 860 ? String(w / 860) : '';
+    var buy = document.getElementById('buy');
+    if (buy) buy.style.zoom = w < 860 ? String(w / 860) : '';
   }
   fit();
   window.addEventListener('resize', fit);
