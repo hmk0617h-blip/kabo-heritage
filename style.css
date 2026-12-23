@@ -193,3 +193,32 @@ h2 small{display:block;font-size:26px;font-weight:700;color:var(--acc);margin-bo
 .end .mk{position:absolute;right:48px;bottom:26px;font-size:17px;color:rgba(243,239,232,.7);font-weight:600}
 .foot{background:var(--ink);color:#A8A196;padding:36px 48px 60px;font-size:19px;line-height:1.7;border-top:1px solid rgba(239,236,229,.2)}
 .foot b{color:#F3EFE8;font-weight:700}
+
+/* 4차 보탬: 가보 공식몰과 겹치는 내용 */
+.in i{display:block;font-style:normal;font-size:19px;font-weight:700;color:var(--acc);letter-spacing:.04em;margin-bottom:6px}
+.dh{font-size:34px;font-weight:800;letter-spacing:-.035em;margin-top:84px}
+.dh+.lys{margin-top:18px}
+.ly i{white-space:nowrap}
+.chks{margin-top:70px;border-top:3px solid var(--paper)}
+.chk{position:relative;padding:22px 0 22px 50px;border-bottom:1px solid var(--line)}
+.chk:before{content:"";position:absolute;left:4px;top:30px;width:20px;height:10px;border-left:3px solid var(--acc);border-bottom:3px solid var(--acc);transform:rotate(-45deg)}
+.chk b{display:block;font-size:30px;font-weight:800;letter-spacing:-.035em}
+.chk span{display:block;font-size:21px;line-height:1.55;color:var(--body);margin-top:6px}
+.cts{border:1px solid var(--line);border-top:0;padding:4px 22px 8px}
+.cts div{display:grid;grid-template-columns:170px 1fr;gap:14px;padding:14px 0;border-top:1px solid var(--line);align-items:baseline}
+.cts div:first-child{border-top:0}
+.cts dt{font-size:20px;font-weight:700;color:var(--acc)}
+.cts dd{font-size:22px;line-height:1.5;color:var(--body)}
+.ctl{border-bottom:0}
+.sfs.two{grid-template-columns:1fr 1fr}
+.dirs{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:44px;border-top:3px solid var(--ink);border-bottom:1px solid var(--line)}
+.dir{padding:18px 0 22px 16px;border-left:1px solid var(--line)}
+.dir:first-child{border-left:0;padding-left:0}
+.dir i{font-style:normal;font-size:19px;font-weight:700;color:var(--acc);letter-spacing:.04em}
+.dir b{display:block;font-size:34px;font-weight:800;letter-spacing:-.04em;margin-top:6px;line-height:1.2}
+.dir span{display:block;font-size:20px;color:var(--mute);font-weight:600;margin-top:8px}
+.marks{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.marks li{font-size:21px;font-weight:700;padding:8px 16px;border:2px solid var(--ink);background:var(--card)}
+.nts{margin-top:18px;border-top:3px solid var(--ink)}
+.nts li{position:relative;font-size:22px;line-height:1.55;color:var(--body);padding:16px 0 16px 26px;border-bottom:1px solid var(--line)}
+.nts li:before{content:"";position:absolute;left:4px;top:28px;width:8px;height:8px;background:var(--acc)}
